@@ -1,0 +1,16 @@
+Renewals Vault license
+
+Copyright (c) 2026 [Your name or business]. All rights reserved.
+
+When you buy Renewals Vault you may:
+- use it for yourself, your family and your own business, on as many of your own devices as you like
+- host it on your own website for that use
+- change the code, name, icon and look for that use
+
+You may not:
+- sell, share, give away or re-upload the source files, changed or unchanged, as a product or template
+- offer it to other people as a hosted service or app under any name
+
+The software is provided "as is", without warranty of any kind. It is a reminder tool. You are still responsible for renewing your documents, policies and services on time. The author is not liable for any missed renewal, fine, loss or damage that comes from using it.
+
+Support and questions: [your email]
