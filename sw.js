@@ -1,6 +1,6 @@
 // Renewals Vault offline cache. Change VERSION whenever you upload new files, so phones pick them up.
-var VERSION = 'renewals-vault-1.0.0';
-var FILES = ['./', 'index.html', 'core.js', 'app.js', 'manifest.webmanifest', 'icons/icon-180.png', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-32.png', 'icons/icon-maskable-512.png'];
+var VERSION = 'renewals-vault-1.0.0-lic1';
+var FILES = ['./', 'index.html', 'license.js', 'core.js', 'app.js', 'manifest.webmanifest', 'icons/icon-180.png', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-32.png', 'icons/icon-maskable-512.png'];
 
 self.addEventListener('install', function (e) {
   e.waitUntil(caches.open(VERSION).then(function (c) { return c.addAll(FILES); }).then(function () { return self.skipWaiting(); }));
